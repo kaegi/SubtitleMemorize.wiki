@@ -5,7 +5,7 @@ Welcome to the SubtitleMemorize wiki!
 * [Installation](/ChangSpivey/SubtitleMemorize/wiki/Installation)
 * [Basic Usage](/ChangSpivey/SubtitleMemorize/wiki/Basic Usage)
 * [Advanced Usage](/ChangSpivey/SubtitleMemorize/wiki/Advanced Usage)
-* [Import into Anki](/ChangSpivey/SubtitleMemorize/wiki/Import from Anki)
+* [Import to Anki](/ChangSpivey/SubtitleMemorize/wiki/Import to Anki)
 * [MorphMan](https://github.com/ChangSpivey/MorphMan)
 
 ## Changes
