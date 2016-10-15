@@ -10,4 +10,4 @@ Welcome to the official SubtitleMemorize wiki!
 
 ## Changes
 
-You can help to improve documentation with your GitHub account!
+You can help to improve this wiki with your GitHub account!
