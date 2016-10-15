@@ -1,4 +1,4 @@
-Welcome to the SubtitleMemorize wiki!
+Welcome to the official SubtitleMemorize wiki!
 
 ## Resources
 
