@@ -1,6 +1,4 @@
-Scroll down to find tutorial how to install all necessary dependencies for your operating system.
-
-Then download and extract the latest version of SubtitleMemorize from [here](https://github.com/ChangSpivey/SubtitleMemorize/releases). To start the program, execute the file `SubtitleMemorize.sh` or `bin/SubtitleMemorize.exe` in the extracted directory.
+Scroll down to find tutorial how to install all necessary dependencies for your operating system - then download and extract the latest version of SubtitleMemorize from [here](https://github.com/ChangSpivey/SubtitleMemorize/releases). To start the program, execute the file `SubtitleMemorize.sh` or `bin/SubtitleMemorize.exe` in the extracted directory.
 
 #### Ubuntu 16.04 LTS
 
