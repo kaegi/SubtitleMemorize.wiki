@@ -1,4 +1,4 @@
-After installing the dependencies for your distribution mentioned in [Installation](/ChangSpivey/SubtitleMemorize/wiki/Installation) section run following commands:
+After installing the dependencies for your distribution mentioned in [Installation](/ChangSpivey/SubtitleMemorize/wiki/Installation) section, run following commands:
 
 ```bash
 # building
