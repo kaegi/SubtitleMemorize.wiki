@@ -8,6 +8,8 @@ Welcome to the SubtitleMemorize wiki!
 * [Import to Anki](/ChangSpivey/SubtitleMemorize/wiki/Import to Anki)
 * [MorphMan](https://github.com/ChangSpivey/MorphMan)
 
+* [Building from Source](/ChangSpivey/SubtitleMemorize/wiki/Building from Source)
+
 ## Changes
 
 You can help to improve documentation with your GitHub account!
