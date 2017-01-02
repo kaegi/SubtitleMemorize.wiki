@@ -5,3 +5,5 @@
 -   Copy the files inside the generated `*_audio` and `*_snapshots` folders into `~/Documents/Anki/Username/collection.media/`.
 
 -   That's it! You are good to go!
+
+-   To greatly improve your learning speed you might want to check out [MorphMan](https://github.com/ChangSpivey/MorphMan). 
