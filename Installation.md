@@ -6,7 +6,7 @@ Open your terminal and type in:
 sudo apt-get install libav-tools libavcodec-extra mpv
 ```
 
-Download and extract the latest version of SubtitleMemorize from [here](https://github.com/ChangSpivey/SubtitleMemorize/releases). To start the program, execute the file `SubtitleMemorize` in the extracted directory.
+Download and extract the latest version of SubtitleMemorize from [here](https://github.com/kaegi/SubtitleMemorize/releases). To start the program, execute the file `SubtitleMemorize` in the extracted directory.
 
 #### Linux Mint 18
 
@@ -16,7 +16,7 @@ Open your terminal and type in:
 sudo apt-get install libav-tools libavcodec-extra mpv
 ```
 
-Download and extract the latest version of SubtitleMemorize from [here](https://github.com/ChangSpivey/SubtitleMemorize/releases). To start the program, execute the file `SubtitleMemorize` in the extracted directory.
+Download and extract the latest version of SubtitleMemorize from [here](https://github.com/kaegi/SubtitleMemorize/releases). To start the program, execute the file `SubtitleMemorize` in the extracted directory.
 
 #### Arch Linux
 
@@ -26,11 +26,11 @@ Open your terminal and type in:
 sudo pacman -S ffmpeg gtk3 mpv
 ```
 
-Download and extract the latest version of SubtitleMemorize from [here](https://github.com/ChangSpivey/SubtitleMemorize/releases). To start the program, execute the file `SubtitleMemorize` in the extracted directory.
+Download and extract the latest version of SubtitleMemorize from [here](https://github.com/kaegi/SubtitleMemorize/releases). To start the program, execute the file `SubtitleMemorize` in the extracted directory.
 
 #### Windows
 
-Download and extract the latest version of SubtitleMemorize from [here](https://github.com/ChangSpivey/SubtitleMemorize/releases).
+Download and extract the latest version of SubtitleMemorize from [here](https://github.com/kaegi/SubtitleMemorize/releases).
 
 Start the installers in the `installation` directory and follow the given instructions. The `dotNet4_6_1.exe` installer might show you a `already installed in higher version` warning, which is acceptable. To start SubtitleMemorize, execute `SubtitleMemorize.bat` in the main extracted directory.
 
