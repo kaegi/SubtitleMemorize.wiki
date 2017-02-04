@@ -6,4 +6,4 @@
 
 -   That's it! You are good to go!
 
--   To greatly improve your learning speed you might want to check out [MorphMan](https://github.com/ChangSpivey/MorphMan). 
+-   To greatly improve your learning speed you might want to check out [MorphMan](https://github.com/kaegi/MorphMan). 
