@@ -14,4 +14,4 @@ After that, click on `Preview`. A dialog will open that looks like this:
 
 By clicking on `Go`, all non-grey lines will get exported. A dialog will indicate the status.
 
-After that, you only have to import the generated files into Anki. You will find a tutorial for that [here](/kaegi/SubtitleMemorize/wiki/Import to Anki) on this wiki.
+After that, you only have to import the generated files into Anki. You will find a tutorial for that [here](/kaegi/SubtitleMemorize/wiki/Import-to-Anki) on this wiki.
